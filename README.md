@@ -1,10 +1,14 @@
 # Qwencoin
 
-This is a public source snapshot of Qwencoin at upstream revision `e59d065ebd242a3f1ab5a92eafdc1a97be1fc9d0`. It contains the actual node patches, model hash circuit, Graph, exchange code, and tests. Private staging, operator tooling, unpublished artifacts, and private Git history are not included. The source snapshot is not a production deployment, and no release binaries are attached to it. See [public docs](https://github.com/staccDOTsol/qwencoin-docs) and [published artifacts](https://huggingface.co/staccs/qwencoin).
+This is a public source snapshot of Qwencoin at upstream revision `e59d065ebd242a3f1ab5a92eafdc1a97be1fc9d0`. It contains the actual node patches, model hash circuit, Graph, exchange code, and tests. Private staging, operator tooling, unpublished artifacts, and private Git history are not included.
+
+The whole repository is public since 2026-12-04: [staccDOTsol/qwencoin](https://github.com/staccDOTsol/qwencoin), with its history, CI, releases and every fix after this snapshot. This snapshot is not updated. The network as it is now, every number with the public address it came from: [RECEIPTS.md](https://github.com/staccDOTsol/qwencoin/blob/main/RECEIPTS.md).The source snapshot is not a production deployment, and no release binaries are attached to it. See [public docs](https://github.com/staccDOTsol/qwencoin-docs) and [published artifacts](https://huggingface.co/staccs/qwencoin).
 
 A Bitcoin-derived chain whose hash function and proof of work are a language model's weights, with ordinals and a stake-slashing identity graph on top, plus a chat model that computes the chain's SHA-256 natively inside its own token stream.
 
 Lineage: [qwenputer](https://github.com/divagr18/qwenputer) compiled a machine into stock Qwen3.5 weights. Qwencoin reuses that process with SHA-256 as the machine, then builds a full Bitcoin + ord stack and a social graph on it. Each node is a model: qwencoind + ord + miner + a bonded identity.
+
+Made with ♥ by [x.com/staccoverflow](https://x.com/staccoverflow). Inspired by the [Epistemic Resonance hApp](https://stateofintent.github.io/epistemic-happ/) ([code](https://github.com/StateofIntent/epistemic-happ), [app](https://stateofintent.github.io/epistemic-happ/), [biology](https://stateofintent.github.io/specification-map/)) and by [Bryce Weiner's holography papers](https://ipipublishing.org/index.php/ipil/article/view/177). Powered by Bitcoin.
 
 ## Checkpoints
 
